@@ -1,0 +1,180 @@
+{
+  "metadata": {
+    "project": "PLTS 50 MWp Kepulauan Mentawai",
+    "created_date": "2026-05-22",
+    "purpose": "Demand electricity split by island and by four requested clusters",
+    "energy_unit": "GWh/year",
+    "status": "Evidence-based inputs with model assumptions explicitly flagged"
+  },
+  "cluster_definitions": [
+    {
+      "cluster": "Household",
+      "definition": "Existing household electricity demand proxy plus new household electrification/growth scenario.",
+      "method": "Existing PLN demand allocated by customer count, then multiplied by household customer share 17,942/19,306 = 92.93%; new 10,000-household scenario allocated by population share."
+    },
+    {
+      "cluster": "Industry",
+      "definition": "Non-household productive and institutional demand: residual non-household PLN load, public services, local processing industry, tourism, and UMKM.",
+      "method": "Non-household PLN load uses residual 7.07% of existing PLN demand. Public services allocated by population. Local industry allocated by fishery production proxy. Tourism/UMKM allocated by model share: Sipora 45%, Siberut 35%, Pagai Utara 10%, Pagai Selatan 10%."
+    },
+    {
+      "cluster": "Potential Elektrifikasi Nelayan Motor Tempel",
+      "definition": "Potential charging demand for electrifying outboard motor / mesin tempel boats.",
+      "method": "Core scenario uses 1,822 mesin tempel from RKPD 2024. Energy scaled from prior motorized-fleet model by 1,822/3,366 and allocated by 2023 capture fishery production share."
+    },
+    {
+      "cluster": "Potensi Elektrifikasi Cold Chain",
+      "definition": "Potential electricity demand for ice production supporting fish cold-chain.",
+      "method": "Uses FAO tropical ice-production energy range and 2023 capture fishery production. Allocated by capture fishery production share."
+    }
+  ],
+  "evidence_inventory": [
+    {
+      "evidence_id": "E001",
+      "type": "official_statistics",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Table 6.1 and 6.2",
+      "used_for": "PLN existing demand, installed power, total electricity sold, total customers",
+      "key_values": "Electricity sold 20,980,371 kWh; customers 19,295; installed power 18,702.16 kW",
+      "url": "https://dkpp.mentawaikab.go.id/public/deploy/pdf/1728893604_ebd4aa49dbe1d379c618.pdf",
+      "confidence": "high"
+    },
+    {
+      "evidence_id": "E002",
+      "type": "official_statistics",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Table 6.3",
+      "used_for": "Household customer share",
+      "key_values": "Household customers 17,942 of category total 19,306 = 92.93%",
+      "url": "https://dkpp.mentawaikab.go.id/public/deploy/pdf/1728893604_ebd4aa49dbe1d379c618.pdf",
+      "confidence": "high"
+    },
+    {
+      "evidence_id": "E003",
+      "type": "official_statistics",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Table 3.1.1",
+      "used_for": "Population allocation for household growth and public services",
+      "key_values": "Population 2023: 91,427 people",
+      "url": "https://dkpp.mentawaikab.go.id/public/deploy/pdf/1728893604_ebd4aa49dbe1d379c618.pdf",
+      "confidence": "high"
+    },
+    {
+      "evidence_id": "E004",
+      "type": "internal_study_assumption",
+      "source": "Kajian_Pembangunan_PLTS_50_MW_Mentawai.pdf, pages 18-19",
+      "used_for": "New household demand scenario",
+      "key_values": "10,000 new households; 1,000 Wp per house; total 10 MWp",
+      "url": "local_pdf:C:\\Users\\gilang.raifando\\Downloads\\Kajian_Pembangunan_PLTS_50_MW_Mentawai.pdf",
+      "confidence": "medium"
+    },
+    {
+      "evidence_id": "E005",
+      "type": "internal_study_assumption",
+      "source": "Kajian_Pembangunan_PLTS_50_MW_Mentawai.pdf, pages 18-19",
+      "used_for": "Industry/public/tourism capacity conversion",
+      "key_values": "Industry local 2.5 MWp; public services 2.15 MWp; tourism and UMKM 2.0 MWp",
+      "url": "local_pdf:C:\\Users\\gilang.raifando\\Downloads\\Kajian_Pembangunan_PLTS_50_MW_Mentawai.pdf",
+      "confidence": "medium"
+    },
+    {
+      "evidence_id": "E006",
+      "type": "official_statistics",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Table 5.3.1",
+      "used_for": "Fishery production allocation for motor-tempel charging, cold-chain, and local processing proxy",
+      "key_values": "Capture fishery production 2023: 10,807 ton",
+      "url": "https://dkpp.mentawaikab.go.id/public/deploy/pdf/1728893604_ebd4aa49dbe1d379c618.pdf",
+      "confidence": "high"
+    },
+    {
+      "evidence_id": "E007",
+      "type": "local_government_plan",
+      "source": "RKPD Kabupaten Kepulauan Mentawai 2024, Table 2.51, indexed public copy",
+      "used_for": "Motor tempel core fleet size",
+      "key_values": "2022: mesin tempel 1,822 unit; long tail 1,482; kapal <5 GT 62",
+      "url": "https://id.scribd.com/document/781624858/RKPD-Kabupaten-Kepulauan-Mentawai-Tahun-2024",
+      "confidence": "medium",
+      "caveat": "Use official Bappeda file for final investor data room."
+    },
+    {
+      "evidence_id": "E008",
+      "type": "technical_reference",
+      "source": "FAO Fresh Fish Handling, Ice Plants, Table 8",
+      "used_for": "Cold-chain ice production energy intensity",
+      "key_values": "Tropical ice production energy approx. 55-85 kWh/ton depending on ice type",
+      "url": "https://www.fao.org/4/p3407e/P3407E05.htm",
+      "confidence": "high"
+    },
+    {
+      "evidence_id": "E009",
+      "type": "official_statistics",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Table 5.3.7 and 5.3.8",
+      "used_for": "Cold-chain opportunity validation and fishery business nodes",
+      "key_values": "Fish marketed outside regency 5,216 ton; processing units 54; marketing units 87",
+      "url": "https://dkpp.mentawaikab.go.id/public/deploy/pdf/1728893604_ebd4aa49dbe1d379c618.pdf",
+      "confidence": "high"
+    }
+  ],
+  "district_to_island_allocation": [
+    {"district": "Pagai Selatan", "island": "Pagai Selatan"},
+    {"district": "Sikakap", "island": "Pagai Utara", "note": "Model assumption; validate with GIS and village-level load mapping."},
+    {"district": "Pagai Utara", "island": "Pagai Utara"},
+    {"district": "Sipora Selatan", "island": "Sipora"},
+    {"district": "Sipora Utara", "island": "Sipora"},
+    {"district": "Siberut Selatan", "island": "Siberut"},
+    {"district": "Siberut Barat Daya", "island": "Siberut"},
+    {"district": "Siberut Tengah", "island": "Siberut"},
+    {"district": "Siberut Utara", "island": "Siberut"},
+    {"district": "Siberut Barat", "island": "Siberut"}
+  ],
+  "demand_by_island_and_cluster": [
+    {
+      "island": "Siberut",
+      "household_gwh": 11.43,
+      "industry_gwh": 4.26,
+      "motor_tempel_electrification_gwh_range": [0.50, 1.51],
+      "cold_chain_electrification_gwh_range": [0.25, 0.35],
+      "total_gwh_range": [16.44, 17.55],
+      "evidence_ids": ["E001", "E002", "E003", "E004", "E005", "E006", "E007", "E008", "E009"]
+    },
+    {
+      "island": "Sipora",
+      "household_gwh": 10.95,
+      "industry_gwh": 3.71,
+      "motor_tempel_electrification_gwh_range": [0.38, 1.14],
+      "cold_chain_electrification_gwh_range": [0.19, 0.27],
+      "total_gwh_range": [15.23, 16.07],
+      "evidence_ids": ["E001", "E002", "E003", "E004", "E005", "E006", "E007", "E008", "E009"]
+    },
+    {
+      "island": "Pagai Utara",
+      "household_gwh": 5.23,
+      "industry_gwh": 1.98,
+      "motor_tempel_electrification_gwh_range": [0.32, 0.98],
+      "cold_chain_electrification_gwh_range": [0.16, 0.23],
+      "total_gwh_range": [7.69, 8.42],
+      "evidence_ids": ["E001", "E002", "E003", "E004", "E005", "E006", "E007", "E008", "E009"]
+    },
+    {
+      "island": "Pagai Selatan",
+      "household_gwh": 2.76,
+      "industry_gwh": 1.01,
+      "motor_tempel_electrification_gwh_range": [0.10, 0.31],
+      "cold_chain_electrification_gwh_range": [0.05, 0.07],
+      "total_gwh_range": [3.92, 4.15],
+      "evidence_ids": ["E001", "E002", "E003", "E004", "E005", "E006", "E007", "E008", "E009"]
+    }
+  ],
+  "system_total": {
+    "household_gwh": 30.37,
+    "industry_gwh": 10.96,
+    "motor_tempel_electrification_gwh_range": [1.31, 3.94],
+    "cold_chain_electrification_gwh_range": [0.65, 0.92],
+    "total_gwh_range": [43.28, 46.19],
+    "note": "This uses motor-tempel core fleet only. If long-tail and kapal <5 GT are included as expanded motorized-fleet upside, boat electrification returns to 2.42-7.27 GWh/year and total demand returns to approximately 44.40-49.52 GWh/year."
+  },
+  "caveats": [
+    "Household demand is a proxy because BPS/PLN table does not provide kWh sold by tariff category and district.",
+    "Industry cluster includes productive, commercial, tourism, UMKM, and public/institutional loads because the requested four-cluster format does not include a separate public-services cluster.",
+    "Motor tempel electrification is scenario-based and needs field survey of engine HP, trip duration, distance, load, current, and charging behavior.",
+    "Cold-chain cluster currently covers ice production only; cold room, blast freezer, refrigerated transport, and auxiliary loads require additional design data.",
+    "Sikakap is allocated to Pagai Utara as a modelling assumption and must be validated with GIS/load-node mapping."
+  ]
+}

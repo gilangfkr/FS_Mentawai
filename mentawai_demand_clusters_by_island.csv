@@ -1,0 +1,6 @@
+island,household_gwh,industry_gwh,motor_tempel_electrification_low_gwh,motor_tempel_electrification_high_gwh,cold_chain_electrification_low_gwh,cold_chain_electrification_high_gwh,total_low_gwh,total_high_gwh,evidence_ids
+Siberut,11.43,4.26,0.50,1.51,0.25,0.35,16.44,17.55,"E001;E002;E003;E004;E005;E006;E007;E008;E009"
+Sipora,10.95,3.71,0.38,1.14,0.19,0.27,15.23,16.07,"E001;E002;E003;E004;E005;E006;E007;E008;E009"
+Pagai Utara,5.23,1.98,0.32,0.98,0.16,0.23,7.69,8.42,"E001;E002;E003;E004;E005;E006;E007;E008;E009"
+Pagai Selatan,2.76,1.01,0.10,0.31,0.05,0.07,3.92,4.15,"E001;E002;E003;E004;E005;E006;E007;E008;E009"
+TOTAL,30.37,10.96,1.31,3.94,0.65,0.92,43.28,46.19,"E001;E002;E003;E004;E005;E006;E007;E008;E009"

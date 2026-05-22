@@ -1,0 +1,289 @@
+{
+  "project": {
+    "name": "PLTS 50 MWp Kepulauan Mentawai",
+    "research_date": "2026-05-22",
+    "purpose": "Evidence-based fact registry for investor report and retrieval",
+    "main_internal_source": "C:\\Users\\gilang.raifando\\Downloads\\Kajian_Pembangunan_PLTS_50_MW_Mentawai.pdf"
+  },
+  "facts": [
+    {
+      "id": "F001",
+      "category": "solar_supply",
+      "topic": "GHI Mentawai",
+      "fact": "Kajian internal menyebut GHI Kepulauan Mentawai sekitar 4,9-5,2 kWh/m2/hari.",
+      "value": "4.9-5.2",
+      "unit": "kWh/m2/day",
+      "source": "Kajian PLTS Mentawai, halaman 16-17",
+      "confidence": "medium",
+      "note": "Perlu verifikasi bankable via Global Solar Atlas/PVGIS/Solargis coordinate export."
+    },
+    {
+      "id": "F002",
+      "category": "solar_supply",
+      "topic": "Yield PLTS",
+      "fact": "Kajian internal memakai estimasi produksi konservatif 1.350-1.500 kWh/kWp/tahun.",
+      "value": "1350-1500",
+      "unit": "kWh/kWp/year",
+      "source": "Kajian PLTS Mentawai, halaman 17",
+      "confidence": "medium",
+      "note": "Belum termasuk detail curtailment, BESS dispatch, soiling, degradation, dan availability."
+    },
+    {
+      "id": "F003",
+      "category": "solar_supply",
+      "topic": "Base case produksi 50 MWp",
+      "fact": "PLTS 50 MWp menghasilkan sekitar 67,5-75,0 GWh/tahun dengan yield 1.350-1.500 kWh/kWp/tahun.",
+      "value": "67.5-75.0",
+      "unit": "GWh/year",
+      "source": "Calculated from F002",
+      "confidence": "medium",
+      "note": "Base case defensible untuk investor sampai P50/P90 tersedia."
+    },
+    {
+      "id": "F004",
+      "category": "data_quality",
+      "topic": "Inconsistency produksi PLTS",
+      "fact": "Kajian internal memuat tiga angka produksi tahunan berbeda: 50 GWh/tahun, 67,5-75 GWh/tahun implied, dan 87,6 GWh/tahun.",
+      "value": "50; 67.5-75; 87.6",
+      "unit": "GWh/year",
+      "source": "Kajian PLTS Mentawai, halaman 17, 33, 57-58",
+      "confidence": "high",
+      "note": "Wajib rekonsiliasi sebelum final investor memo."
+    },
+    {
+      "id": "F005",
+      "category": "existing_demand",
+      "topic": "Daya terpasang PLN 2023",
+      "fact": "Daya terpasang listrik PLN di Kabupaten Kepulauan Mentawai pada 2023 adalah 18.702,16 kW.",
+      "value": "18702.16",
+      "unit": "kW",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 6.1",
+      "confidence": "high",
+      "note": "Sumber PLN ULP Kabupaten Kepulauan Mentawai."
+    },
+    {
+      "id": "F006",
+      "category": "existing_demand",
+      "topic": "Produksi listrik PLN 2023",
+      "fact": "Produksi listrik PLN di Kabupaten Kepulauan Mentawai pada 2023 adalah 23.051.051 kWh.",
+      "value": "23051051",
+      "unit": "kWh/year",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 6.1",
+      "confidence": "high",
+      "note": "Data kecamatan tidak tersedia karena sistem data PLN tidak mendukung penyajian kecamatan."
+    },
+    {
+      "id": "F007",
+      "category": "existing_demand",
+      "topic": "Listrik terjual PLN 2023",
+      "fact": "Listrik PLN terjual di Kabupaten Kepulauan Mentawai pada 2023 adalah 20.980.371 kWh.",
+      "value": "20980371",
+      "unit": "kWh/year",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 6.1",
+      "confidence": "high",
+      "note": "Dipakai sebagai demand eksisting minimum."
+    },
+    {
+      "id": "F008",
+      "category": "existing_demand",
+      "topic": "Jumlah pelanggan PLN 2023",
+      "fact": "Jumlah pelanggan listrik PLN di Kabupaten Kepulauan Mentawai pada 2023 adalah 19.295 pelanggan.",
+      "value": "19295",
+      "unit": "customers",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 6.2",
+      "confidence": "high",
+      "note": "Total pelanggan menurut kecamatan."
+    },
+    {
+      "id": "F009",
+      "category": "household_demand",
+      "topic": "Pelanggan rumah tangga PLN",
+      "fact": "Pelanggan rumah tangga PLN pada 2023 berjumlah 17.942 pelanggan.",
+      "value": "17942",
+      "unit": "customers",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 6.3",
+      "confidence": "high",
+      "note": "Sekitar 92,93% dari total pelanggan kategori 19.306."
+    },
+    {
+      "id": "F010",
+      "category": "household_demand",
+      "topic": "Proxy konsumsi pelanggan",
+      "fact": "Proxy konsumsi listrik rata-rata pelanggan 2023 adalah sekitar 90,6-93,7 kWh/bulan.",
+      "value": "90.6-93.7",
+      "unit": "kWh/customer/month",
+      "source": "Calculated from BPS 2024 Tabel 6.1, 6.2, 6.4",
+      "confidence": "medium",
+      "note": "Proxy semua kategori pelanggan, bukan konsumsi rumah tangga murni."
+    },
+    {
+      "id": "F011",
+      "category": "household_demand",
+      "topic": "Tambahan 10.000 rumah",
+      "fact": "Dengan proxy 90,6 kWh/bulan, tambahan 10.000 rumah setara demand sekitar 10,87 GWh/tahun.",
+      "value": "10.87",
+      "unit": "GWh/year",
+      "source": "Calculated from F010 and Kajian PLTS Mentawai halaman 18-19",
+      "confidence": "medium",
+      "note": "Jumlah 10.000 rumah berasal dari asumsi kajian internal."
+    },
+    {
+      "id": "F012",
+      "category": "fishery",
+      "topic": "Produksi perikanan tangkap 2023",
+      "fact": "Produksi perikanan tangkap Mentawai pada 2023 adalah 10.807 ton.",
+      "value": "10807",
+      "unit": "ton/year",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 5.3.1",
+      "confidence": "high",
+      "note": "Sumber Dinas Kelautan dan Perikanan Kepulauan Mentawai."
+    },
+    {
+      "id": "F013",
+      "category": "fishery",
+      "topic": "Ikan dipasarkan keluar kabupaten 2023",
+      "fact": "Ikan yang dipasarkan ke luar Kabupaten Kepulauan Mentawai pada 2023 adalah 5.216 ton.",
+      "value": "5216",
+      "unit": "ton/year",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 5.3.7",
+      "confidence": "high",
+      "note": "Basis demand cold-chain ekspor antarpulau."
+    },
+    {
+      "id": "F014",
+      "category": "fishery",
+      "topic": "Jumlah nelayan 2023",
+      "fact": "Jumlah nelayan Mentawai pada 2023 adalah 6.393 orang.",
+      "value": "6393",
+      "unit": "people",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 5.3.11",
+      "confidence": "high",
+      "note": "Terdiri dari nelayan penuh, sambilan utama, dan sambilan tambahan."
+    },
+    {
+      "id": "F015",
+      "category": "fishery",
+      "topic": "Unit usaha perikanan 2023",
+      "fact": "Pada 2023 terdapat 54 unit pengolahan dan 87 unit pemasaran perikanan.",
+      "value": "54;87",
+      "unit": "units",
+      "source": "BPS Kepulauan Mentawai Dalam Angka 2024, Tabel 5.3.8",
+      "confidence": "high",
+      "note": "Basis desain hub energi nelayan: charging, ice plant, cold room, dan pemasaran."
+    },
+    {
+      "id": "F016",
+      "category": "fishery_electrification",
+      "topic": "Armada bermotor nelayan 2022",
+      "fact": "RKPD 2024 mencatat armada bermotor 2022 sekitar 3.366 unit: long tail 1.482, mesin tempel 1.822, kapal <5 GT 62.",
+      "value": "3366",
+      "unit": "boats",
+      "source": "RKPD Kabupaten Kepulauan Mentawai 2024, Tabel 2.51, indexed public copy",
+      "confidence": "medium",
+      "note": "Perlu salinan resmi Bappeda untuk investor data room."
+    },
+    {
+      "id": "F017",
+      "category": "fishery_electrification",
+      "topic": "Demand charging perahu pilot 10%",
+      "fact": "Pilot elektrifikasi 10% armada bermotor diperkirakan membutuhkan 0,24-0,73 GWh/tahun.",
+      "value": "0.24-0.73",
+      "unit": "GWh/year",
+      "source": "Calculated scenario from F016",
+      "confidence": "low-medium",
+      "note": "Asumsi 336 kapal, 6-12 kWh/trip, 120-180 trip/tahun."
+    },
+    {
+      "id": "F018",
+      "category": "fishery_electrification",
+      "topic": "Demand charging full armada bermotor",
+      "fact": "Elektrifikasi penuh armada bermotor diperkirakan membutuhkan 2,42-7,27 GWh/tahun.",
+      "value": "2.42-7.27",
+      "unit": "GWh/year",
+      "source": "Calculated scenario from F016",
+      "confidence": "low-medium",
+      "note": "Perlu survei jarak melaut, PK mesin, durasi operasi, muatan, dan arus."
+    },
+    {
+      "id": "F019",
+      "category": "cold_chain",
+      "topic": "Energi produksi es tropis",
+      "fact": "FAO memberi kisaran konsumsi listrik produksi es iklim tropis sekitar 55-85 kWh/ton tergantung jenis es.",
+      "value": "55-85",
+      "unit": "kWh/ton ice",
+      "source": "FAO Fresh Fish Handling, Ice Plants, Table 8",
+      "confidence": "high",
+      "note": "Tidak termasuk handling, crushing, storage, dan distribusi dingin."
+    },
+    {
+      "id": "F020",
+      "category": "cold_chain",
+      "topic": "Demand mesin es",
+      "fact": "Jika 50%-100% produksi tangkap diberi es rasio 1:1, demand produksi es sekitar 0,32-0,92 GWh/tahun.",
+      "value": "0.32-0.92",
+      "unit": "GWh/year",
+      "source": "Calculated from F012 and F019",
+      "confidence": "medium",
+      "note": "Rasio es:ikan 1:1 adalah asumsi awal."
+    },
+    {
+      "id": "F021",
+      "category": "investment",
+      "topic": "CAPEX teknis",
+      "fact": "Kajian internal menyebut total estimasi biaya teknis Rp982,25 miliar.",
+      "value": "982.25",
+      "unit": "IDR billion",
+      "source": "Kajian PLTS Mentawai, halaman 32",
+      "confidence": "medium",
+      "note": "Berbeda dari lampiran finansial yang memakai Rp1,15 triliun."
+    },
+    {
+      "id": "F022",
+      "category": "investment",
+      "topic": "CAPEX finansial",
+      "fact": "Lampiran finansial kajian memakai total investasi Rp1,15 triliun.",
+      "value": "1150",
+      "unit": "IDR billion",
+      "source": "Kajian PLTS Mentawai, halaman 57-58",
+      "confidence": "medium",
+      "note": "Perlu rekonsiliasi dengan breakdown CAPEX teknis."
+    },
+    {
+      "id": "F023",
+      "category": "investment",
+      "topic": "Indikator finansial kajian",
+      "fact": "Kajian internal menyebut IRR 13,9%, NPV Rp207,65 miliar, BCR 1,29, dan BEP tahun ke-11.",
+      "value": "IRR 13.9%; NPV 207.65; BCR 1.29; BEP 11",
+      "unit": "mixed",
+      "source": "Kajian PLTS Mentawai, halaman 57-58",
+      "confidence": "medium",
+      "note": "Bergantung pada produksi energi, tarif, CAPEX, dan O&M yang perlu dikunci."
+    }
+  ],
+  "source_links": [
+    {
+      "name": "BPS Kepulauan Mentawai Dalam Angka 2024",
+      "url": "https://dkpp.mentawaikab.go.id/public/deploy/pdf/1728893604_ebd4aa49dbe1d379c618.pdf"
+    },
+    {
+      "name": "BPS publication page 2024",
+      "url": "https://mentawaikab.bps.go.id/id/publication/2024/02/28/04af6f2789032e0e9acd008d/kabupaten-kepulauan-mentawai-dalam-angka-2024.html"
+    },
+    {
+      "name": "FAO Fresh Fish Handling - Ice Plants",
+      "url": "https://www.fao.org/4/p3407e/P3407E05.htm"
+    },
+    {
+      "name": "ANTARA Foto - Rasio elektrifikasi PLN Mentawai",
+      "url": "https://www.antarafoto.com/view/2568225/pln-elektrification-ratio-in-mentawai"
+    },
+    {
+      "name": "Global Solar Atlas FAQ",
+      "url": "https://globalsolaratlas.info/support/faq"
+    },
+    {
+      "name": "RKPD Mentawai 2024 indexed copy",
+      "url": "https://id.scribd.com/document/781624858/RKPD-Kabupaten-Kepulauan-Mentawai-Tahun-2024"
+    }
+  ]
+}

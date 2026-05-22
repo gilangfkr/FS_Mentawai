@@ -1,0 +1,175 @@
+{
+  "metadata": {
+    "project": "PLTS 50 MWp Kepulauan Mentawai",
+    "created_date": "2026-05-22",
+    "purpose": "Simple structured demand registry by island for investor report and retrieval",
+    "currency": "Not applicable",
+    "energy_unit": "GWh/year",
+    "capacity_unit": "MWp",
+    "status": "Indicative model; evidence-based inputs plus clearly labelled assumptions"
+  },
+  "source_inputs": {
+    "pln_electricity_sold_2023_gwh": 20.980371,
+    "pln_customers_2023": 19295,
+    "population_2023": 91427,
+    "capture_fishery_2023_ton": 10807,
+    "fish_marketed_outside_regency_2023_ton": 5216,
+    "household_new_connection_scenario_units": 10000,
+    "household_new_connection_energy_gwh": 10.87,
+    "boat_charging_full_fleet_gwh_range": [2.42, 7.27],
+    "ice_machine_full_capture_fishery_gwh_range": [0.65, 0.92],
+    "public_services_energy_gwh_mid": 3.064,
+    "local_industry_energy_gwh_mid": 3.563,
+    "tourism_umkm_energy_gwh_mid": 2.85,
+    "pv_yield_range_kwh_per_kwp_year": [1350, 1500],
+    "reserve_margin_for_planning": 0.15
+  },
+  "allocation_rules": [
+    {
+      "component": "Existing PLN demand",
+      "method": "Allocated by 2023 PLN customer count per district because district-level kWh sales are not available in BPS table."
+    },
+    {
+      "component": "New household electrification/growth",
+      "method": "Allocated by 2023 population share per island."
+    },
+    {
+      "component": "Fishing boat charging",
+      "method": "Allocated by 2023 capture fishery production share per island."
+    },
+    {
+      "component": "Ice machines and fish cold-chain",
+      "method": "Allocated by 2023 capture fishery production share per island."
+    },
+    {
+      "component": "Public services: Lapas/offices/schools/puskesmas",
+      "method": "Converted from 2.15 MWp internal-study capacity to energy at midpoint yield 1,425 kWh/kWp/year, then allocated by population share."
+    },
+    {
+      "component": "Local industry: fish/banana/coconut processing",
+      "method": "Converted from 2.5 MWp internal-study capacity to energy at midpoint yield 1,425 kWh/kWp/year, then allocated by fish production share as a productive-load proxy."
+    },
+    {
+      "component": "Tourism and UMKM",
+      "method": "Converted from 2 MWp internal-study capacity to energy at midpoint yield 1,425 kWh/kWp/year. Allocation model: Sipora 45%, Siberut 35%, Pagai Utara 10%, Pagai Selatan 10%."
+    },
+    {
+      "component": "Sikakap allocation",
+      "method": "Sikakap district is allocated to Pagai Utara/North Pagai for this island split. Treat as a modelling assumption requiring GIS/tapak validation."
+    }
+  ],
+  "district_inputs": [
+    {"district": "Pagai Selatan", "assigned_island": "Pagai Selatan", "population_2023": 9562, "pln_customers_2023": 1601, "capture_fishery_ton_2023": 842, "fish_marketed_outside_ton_2023": 238, "processing_units_2023": 9, "marketing_units_2023": 2},
+    {"district": "Sikakap", "assigned_island": "Pagai Utara", "population_2023": 10439, "pln_customers_2023": 2008, "capture_fishery_ton_2023": 1946, "fish_marketed_outside_ton_2023": 1309, "processing_units_2023": 3, "marketing_units_2023": 14},
+    {"district": "Pagai Utara", "assigned_island": "Pagai Utara", "population_2023": 6299, "pln_customers_2023": 1200, "capture_fishery_ton_2023": 732, "fish_marketed_outside_ton_2023": 350, "processing_units_2023": 2, "marketing_units_2023": 2},
+    {"district": "Sipora Selatan", "assigned_island": "Sipora", "population_2023": 10254, "pln_customers_2023": 3091, "capture_fishery_ton_2023": 1346, "fish_marketed_outside_ton_2023": 725, "processing_units_2023": 5, "marketing_units_2023": 5},
+    {"district": "Sipora Utara", "assigned_island": "Sipora", "population_2023": 12974, "pln_customers_2023": 5012, "capture_fishery_ton_2023": 1790, "fish_marketed_outside_ton_2023": 1001, "processing_units_2023": 12, "marketing_units_2023": 34},
+    {"district": "Siberut Selatan", "assigned_island": "Siberut", "population_2023": 10423, "pln_customers_2023": 3002, "capture_fishery_ton_2023": 1426, "fish_marketed_outside_ton_2023": 796, "processing_units_2023": 6, "marketing_units_2023": 13},
+    {"district": "Siberut Barat Daya", "assigned_island": "Siberut", "population_2023": 7382, "pln_customers_2023": 473, "capture_fishery_ton_2023": 711, "fish_marketed_outside_ton_2023": 260, "processing_units_2023": 3, "marketing_units_2023": 3},
+    {"district": "Siberut Tengah", "assigned_island": "Siberut", "population_2023": 7424, "pln_customers_2023": 941, "capture_fishery_ton_2023": 711, "fish_marketed_outside_ton_2023": 259, "processing_units_2023": 2, "marketing_units_2023": 3},
+    {"district": "Siberut Utara", "assigned_island": "Siberut", "population_2023": 8517, "pln_customers_2023": 1588, "capture_fishery_ton_2023": 984, "fish_marketed_outside_ton_2023": 278, "processing_units_2023": 10, "marketing_units_2023": 9},
+    {"district": "Siberut Barat", "assigned_island": "Siberut", "population_2023": 8153, "pln_customers_2023": 379, "capture_fishery_ton_2023": 319, "fish_marketed_outside_ton_2023": 0, "processing_units_2023": 2, "marketing_units_2023": 2}
+  ],
+  "island_demand_summary": [
+    {
+      "island": "Siberut",
+      "population_2023": 41899,
+      "pln_customers_2023": 6383,
+      "capture_fishery_ton_2023": 4151,
+      "fish_marketed_outside_ton_2023": 1593,
+      "processing_units_2023": 23,
+      "marketing_units_2023": 30,
+      "existing_pln_demand_gwh": 6.94,
+      "new_household_demand_gwh": 4.98,
+      "boat_charging_gwh_range": [0.93, 2.79],
+      "ice_machine_gwh_range": [0.25, 0.35],
+      "public_services_gwh": 1.40,
+      "local_industry_gwh": 1.37,
+      "tourism_umkm_gwh": 1.00,
+      "holistic_demand_gwh_range_before_reserve": [16.87, 18.84],
+      "pv_capacity_required_mwp_range_before_reserve": [11.2, 14.0],
+      "pv_capacity_required_mwp_range_with_15pct_reserve": [12.9, 16.0],
+      "recommended_plts_allocation_mwp_from_50_mwp": 17.0,
+      "interpretation": "Largest latent demand by population and highest fishery output. Needs multiple mini-grid nodes across South, Central, North, West, and Southwest Siberut."
+    },
+    {
+      "island": "Sipora",
+      "population_2023": 23228,
+      "pln_customers_2023": 8103,
+      "capture_fishery_ton_2023": 3136,
+      "fish_marketed_outside_ton_2023": 1726,
+      "processing_units_2023": 17,
+      "marketing_units_2023": 39,
+      "existing_pln_demand_gwh": 8.81,
+      "new_household_demand_gwh": 2.76,
+      "boat_charging_gwh_range": [0.70, 2.11],
+      "ice_machine_gwh_range": [0.19, 0.27],
+      "public_services_gwh": 0.78,
+      "local_industry_gwh": 1.03,
+      "tourism_umkm_gwh": 1.28,
+      "holistic_demand_gwh_range_before_reserve": [15.56, 17.04],
+      "pv_capacity_required_mwp_range_before_reserve": [10.4, 12.6],
+      "pv_capacity_required_mwp_range_with_15pct_reserve": [11.9, 14.5],
+      "recommended_plts_allocation_mwp_from_50_mwp": 15.0,
+      "interpretation": "Highest current PLN load and strongest tourism/administrative load. Good candidate for early anchor mini-grid and investor-facing demonstrator."
+    },
+    {
+      "island": "Pagai Utara",
+      "population_2023": 16738,
+      "pln_customers_2023": 3208,
+      "capture_fishery_ton_2023": 2678,
+      "fish_marketed_outside_ton_2023": 1659,
+      "processing_units_2023": 5,
+      "marketing_units_2023": 16,
+      "existing_pln_demand_gwh": 3.49,
+      "new_household_demand_gwh": 1.99,
+      "boat_charging_gwh_range": [0.60, 1.80],
+      "ice_machine_gwh_range": [0.16, 0.23],
+      "public_services_gwh": 0.56,
+      "local_industry_gwh": 0.88,
+      "tourism_umkm_gwh": 0.29,
+      "holistic_demand_gwh_range_before_reserve": [7.97, 9.24],
+      "pv_capacity_required_mwp_range_before_reserve": [5.3, 6.8],
+      "pv_capacity_required_mwp_range_with_15pct_reserve": [6.1, 7.9],
+      "recommended_plts_allocation_mwp_from_50_mwp": 8.0,
+      "interpretation": "Pagai Utara plus Sikakap is a productive fishery/logistics hub. Focus on charging, ice plant, cold room, and port-linked services."
+    },
+    {
+      "island": "Pagai Selatan",
+      "population_2023": 9562,
+      "pln_customers_2023": 1601,
+      "capture_fishery_ton_2023": 842,
+      "fish_marketed_outside_ton_2023": 238,
+      "processing_units_2023": 9,
+      "marketing_units_2023": 2,
+      "existing_pln_demand_gwh": 1.74,
+      "new_household_demand_gwh": 1.14,
+      "boat_charging_gwh_range": [0.19, 0.57],
+      "ice_machine_gwh_range": [0.05, 0.07],
+      "public_services_gwh": 0.32,
+      "local_industry_gwh": 0.28,
+      "tourism_umkm_gwh": 0.29,
+      "holistic_demand_gwh_range_before_reserve": [4.00, 4.40],
+      "pv_capacity_required_mwp_range_before_reserve": [2.7, 3.3],
+      "pv_capacity_required_mwp_range_with_15pct_reserve": [3.1, 3.7],
+      "recommended_plts_allocation_mwp_from_50_mwp": 4.0,
+      "interpretation": "Smaller demand base but important for energy equity and resilience. Best served with modular village-level systems and targeted productive-use nodes."
+    }
+  ],
+  "system_level_summary": {
+    "holistic_demand_gwh_range_before_reserve": [44.40, 49.52],
+    "pv_capacity_required_mwp_range_before_reserve": [29.6, 36.7],
+    "pv_capacity_required_mwp_range_with_15pct_reserve": [34.0, 42.2],
+    "proposed_plts_allocation_mwp_total": 44.0,
+    "remaining_capacity_from_50_mwp_for_growth_and_resilience": 6.0,
+    "interpretation": "Indicative holistic demand remains below 50 MWp, leaving room for BESS losses, reserve margin, demand growth, cold-room expansion, water pumps, and new productive loads."
+  },
+  "caveats": [
+    "This is not a load-flow study and does not replace hourly demand profiling.",
+    "District-level electricity sales are not available; allocation uses customer count proxy.",
+    "Boat charging demand is scenario-based and needs vessel survey.",
+    "Ice machine demand uses FAO engineering ranges and does not include cold room/storage auxiliaries.",
+    "Tourism allocation is an investment planning assumption, not a measured demand figure.",
+    "Sikakap allocation to Pagai Utara must be verified with GIS and village-level load mapping."
+  ]
+}
