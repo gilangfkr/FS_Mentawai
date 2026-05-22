@@ -1,4 +1,4 @@
-# FS Mentawai PLTS Demand Report
+# FS_Mentawai
 
 Repository ini berisi report dan data terstruktur untuk analisa demand listrik Kepulauan Mentawai dalam konteks rencana PLTS 50 MWp.
 
